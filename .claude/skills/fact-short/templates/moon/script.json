@@ -1,0 +1,14 @@
+{"title": "Mirrors on the Moon", "takes": [{"take": "T01_all", "lines": [
+ {"id": 1, "text": "The Moon landings left evidence you can still hit with a laser.", "spoken": "The Moon landings left evidence you can still hit with a laser.", "hero": "title", "typed": "", "gap_after": 0.4},
+ {"id": 2, "text": "In 1969, Apollo 11's crew set up a panel of mirrors on the lunar surface.", "spoken": "In nineteen sixty-nine, Apollo eleven's crew set up a panel of mirrors on the lunar surface.", "hero": "1969 card", "typed": "1969"},
+ {"id": 3, "text": "Apollo 14 and 15 left two more in 1971.", "spoken": "Apollo fourteen and fifteen left two more in nineteen seventy-one.", "hero": "1971 card", "typed": "1971"},
+ {"id": 4, "text": "In 2011, a NASA orbiter photographed the landing sites, astronaut footpaths included.", "spoken": "In twenty eleven, a NASA orbiter photographed the landing sites, astronaut footpaths included.", "hero": "2011 card", "typed": "2011"},
+ {"id": 5, "text": "And observatories on Earth still bounce lasers off those mirrors today.", "spoken": "And observatories on Earth still bounce lasers off those mirrors today.", "hero": "today card", "typed": "TODAY"},
+ {"id": 6, "text": "The light covers about 770,000 kilometers there and back, in two and a half seconds.", "spoken": "The light covers about seven hundred and seventy thousand kilometers there and back, in two and a half seconds.", "hero": "counter 770,000 KM + 2.5 SECONDS", "typed": "770,000 KM"},
+ {"id": 7, "text": "So the next time someone says the landings were faked, remember:", "spoken": "So the next time someone says the landings were faked, remember:", "hero": "fly back to title (loop)", "typed": ""}]}],
+ "fact_notes": ["Apollo 11 Laser Ranging Retroreflector deployed July 1969; Apollo 14 (Feb 1971) and Apollo 15 (Jul 1971) also left retroreflectors (NASA).",
+  "Lunar laser ranging continues today (e.g. Apache Point APOLLO, Observatoire de la Cote d'Azur).",
+  "Soviet Lunokhod 1 and 2 also carry reflectors, so the script does NOT claim the mirrors alone prove crewed landings.",
+  "Lunar Reconnaissance Orbiter images (2009; sharper lower-orbit images 2011) show descent stages and astronaut footpaths (NASA, Sept 2011).",
+  "Mean Earth-Moon distance 384,400 km; round trip ~768,800 km; light time ~2.56 s.",
+  "Cards are spaced evenly, NOT to scale."]}

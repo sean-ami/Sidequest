@@ -1,0 +1,13 @@
+{"title": "MKUltra Was Real", "takes": [{"take": "T01_all", "lines": [
+ {"id": 1, "text": "The CIA really did run secret mind-control experiments.", "spoken": "The CIA really did run secret mind-control experiments.", "hero": "title", "typed": "", "gap_after": 0.4},
+ {"id": 2, "text": "It was called MKUltra, and it was approved in 1953.", "spoken": "It was called M K Ultra, and it was approved in nineteen fifty-three.", "hero": "1953 card", "typed": "1953"},
+ {"id": 3, "text": "Researchers dosed people with LSD, sometimes without their knowledge.", "spoken": "Researchers dosed people with L S D, sometimes without their knowledge.", "hero": "LSD card", "typed": "LSD"},
+ {"id": 4, "text": "In 1973, the CIA director ordered the files destroyed.", "spoken": "In nineteen seventy-three, the C I A director ordered the files destroyed.", "hero": "1973 card", "typed": "1973"},
+ {"id": 5, "text": "But about 20,000 documents survived, misfiled, and surfaced in 1977.", "spoken": "But about twenty thousand documents survived, misfiled, and surfaced in nineteen seventy-seven.", "hero": "counter + 1977 card", "typed": "20,000"},
+ {"id": 6, "text": "The Senate held hearings, and it all became public record.", "spoken": "The Senate held hearings, and it all became public record.", "hero": "pull back", "typed": ""},
+ {"id": 7, "text": "So the next time someone says it's just a conspiracy theory, remember:", "spoken": "So the next time someone says it's just a conspiracy theory, remember:", "hero": "fly back to title (loop)", "typed": ""}]}],
+ "fact_notes": ["MKUltra approved by CIA Director Allen Dulles, 13 April 1953 (Senate Select Committee on Intelligence hearing, 3 Aug 1977).",
+  "LSD given to subjects, some unwitting (e.g. Frank Olson 1953; Operation Midnight Climax) - Church Committee report 1976; 1977 Senate hearing.",
+  "1973: DCI Richard Helms ordered MKUltra files destroyed.",
+  "1977: about 20,000 surviving documents (financial records stored separately) found after a FOIA request by John Marks; Senate hearing 3 Aug 1977.",
+  "Cards are spaced evenly, NOT to scale."]}

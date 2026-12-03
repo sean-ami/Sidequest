@@ -44,7 +44,7 @@ fifo. Then the user runs `/reload-plugins`.
    - Hedge where the science hedges (for example "shark-like fish", "about", "c.").
    - Refuse popular myths, such as the 60%-banana DNA claim or "blood vessels wrap the Earth".
    - Before narrating any span between BC and AD dates, remember there is no year zero.
-2. **Project:** `bash scripts/new.sh <name> [timeline|wombat|cleopatra|mammoth|guillotine|oxford]`.
+2. **Project:** `bash scripts/new.sh <name> [timeline|wombat|cleopatra|mammoth|guillotine|oxford|mkultra|moon]`.
    - `timeline` (the sharks template) is a vertical scale-accurate timeline with cards, bars and counters.
    - `wombat` is a free layout: a counting grid, a measured object, a stack and cards.
 3. **Script.**
@@ -104,4 +104,4 @@ your stomach lining renews every few days.
 **Animals:** a Greenland shark may predate the USA; octopuses have three hearts and blue blood;
 tardigrades have survived space; a mantis shrimp's punch boils water.
 
-**Done:** Cleopatra and the iPhone, sharks and trees, mammoths and pyramids, wombat cubes, guillotine and Star Wars, Oxford and the Aztecs.
+**Done:** Cleopatra and the iPhone, sharks and trees, mammoths and pyramids, wombat cubes, guillotine and Star Wars, Oxford and the Aztecs, MKUltra was real, mirrors on the Moon.
