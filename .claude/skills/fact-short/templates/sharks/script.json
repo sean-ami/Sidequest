@@ -1,0 +1,10 @@
+{"title": "Older Than Trees", "takes": [{"take": "T01_all", "lines": [
+ {"id": 1, "text": "Sharks are older than trees.", "spoken": "Sharks are older than trees.", "hero": "title", "typed": "OLDER THAN TREES", "gap_after": 0.4},
+ {"id": 2, "text": "The first shark-like fish were swimming about 450 million years ago.", "spoken": "The first shark-like fish were swimming about four hundred and fifty million years ago.", "hero": "shark marker", "typed": "450 MILLION YEARS AGO"},
+ {"id": 3, "text": "The first true trees didn't appear until about 385 million years ago.", "spoken": "The first true trees didn't appear until about three hundred and eighty-five million years ago.", "hero": "tree marker", "typed": "385 MILLION YEARS AGO"},
+ {"id": 4, "text": "That's a 65-million-year head start.", "spoken": "That's a sixty-five million year head start.", "hero": "gap bar + counter", "typed": "65 MILLION YEARS"},
+ {"id": 5, "text": "They beat the dinosaurs by more than 200 million years, too.", "spoken": "They beat the dinosaurs by more than two hundred million years, too.", "hero": "dinosaur marker", "typed": "DINOSAURS: 233 MYA"},
+ {"id": 6, "text": "So the next time you walk through an ancient forest, remember:", "spoken": "So the next time you walk through an ancient forest, remember:", "hero": "fly back to title (loop)", "typed": ""}]}],
+ "fact_notes": ["Earliest shark evidence: shark-like scales ~450 Mya (Late Ordovician); 'shark-like fish' wording is deliberate (Smithsonian Ocean / NHM).",
+  "Earliest trees: Wattieza / Archaeopteris ~385 Mya, Middle-Late Devonian (Stein et al. 2007, Nature).",
+  "Earliest dinosaurs ~233 Mya (Late Triassic). 450-233 = 217 million years."]}

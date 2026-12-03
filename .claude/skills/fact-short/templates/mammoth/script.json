@@ -1,0 +1,10 @@
+{"title": "Mammoths and Pyramids", "takes": [{"take": "T01_all", "lines": [
+ {"id": 1, "text": "Woolly mammoths were still alive when the Great Pyramid was built.", "spoken": "Woolly mammoths were still alive when the Great Pyramid was built.", "hero": "title", "typed": "MAMMOTHS SAW THE PYRAMIDS", "gap_after": 0.4},
+ {"id": 2, "text": "The Great Pyramid was finished around 2560 BC.", "spoken": "The Great Pyramid was finished around twenty-five sixty B C.", "hero": "pyramid marker", "typed": "c. 2560 BC"},
+ {"id": 3, "text": "Most mammoths were long gone, but on Wrangel Island, off the coast of Siberia, a small herd held on.", "spoken": "Most mammoths were long gone, but on Wrangel Island, off the coast of Siberia, a small herd held on.", "hero": "Wrangel Island card", "typed": "WRANGEL ISLAND"},
+ {"id": 4, "text": "The last of them died out around 2000 BC.", "spoken": "The last of them died out around two thousand B C.", "hero": "extinction marker", "typed": "c. 2000 BC"},
+ {"id": 5, "text": "That's more than 500 years after the pyramid was finished.", "spoken": "That's more than five hundred years after the pyramid was finished.", "hero": "gap bar + counter", "typed": "500+ YEARS"},
+ {"id": 6, "text": "So when you picture ancient Egypt, remember:", "spoken": "So when you picture ancient Egypt, remember:", "hero": "fly back to title (loop)", "typed": ""}]}],
+ "fact_notes": ["Great Pyramid completed c. 2560 BC.",
+  "Wrangel Island mammoths went extinct about 4,000 years ago (Vartanyan et al.; Dehasque et al. 2024, Cell). c. 2000 BC; some estimates c. 1700 BC.",
+  "2560 - 2000 = 560 years; 'more than 500' is safe either way."]}

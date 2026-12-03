@@ -1,0 +1,29 @@
+{"title": "Closer to the iPhone",
+ "takes": [
+  {"take": "T01_all", "lines": [
+   {"id": 1, "text": "Cleopatra lived closer to the iPhone than to the building of the Great Pyramid.",
+    "spoken": "Cleopatra lived closer to the iPhone than to the building of the Great Pyramid.",
+    "hero": "title", "typed": "SHE'S CLOSER TO US", "gap_after": 0.5},
+   {"id": 2, "text": "The Great Pyramid was finished around 2560 BC, for the pharaoh Khufu.",
+    "spoken": "The Great Pyramid was finished around twenty-five sixty B C, for the pharaoh Khufu.",
+    "hero": "pyramid marker", "typed": "c. 2560 BC"},
+   {"id": 3, "text": "Cleopatra was born in 69 BC.",
+    "spoken": "Cleopatra was born in sixty-nine B C.",
+    "hero": "Cleopatra marker", "typed": "69 BC"},
+   {"id": 4, "text": "By then, the pyramid was already almost 2,500 years old.",
+    "spoken": "By then, the pyramid was already almost twenty-five hundred years old.",
+    "hero": "first bar + counter", "typed": "2,491 YEARS"},
+   {"id": 5, "text": "Then, in 2007, Steve Jobs unveiled the iPhone.",
+    "spoken": "Then, in two thousand seven, Steve Jobs unveiled the iPhone.",
+    "hero": "iPhone marker", "typed": "2007"},
+   {"id": 6, "text": "From her birth to that day: about 2,075 years.",
+    "spoken": "From her birth to that day: about two thousand and seventy-five years.",
+    "hero": "second, shorter bar + counter", "typed": "2,075 YEARS"},
+   {"id": 7, "text": "So the next time someone says ancient Egypt was all one era, remember:",
+    "spoken": "So the next time someone says ancient Egypt was all one era, remember:",
+    "hero": "camera returns to the title frame for the loop", "typed": ""}]}
+ ],
+ "fact_notes": [
+  "Great Pyramid completed c. 2560 BC for Khufu. Cleopatra VII born 69 BC, died 30 BC. iPhone announced 9 Jan 2007.",
+  "2560 BC to 69 BC = 2,491 years; 69 BC to 2007 = 2,075 years (no year zero).",
+  "Loop: line 7 ends on 'remember:' and the video restarts on line 1."]}

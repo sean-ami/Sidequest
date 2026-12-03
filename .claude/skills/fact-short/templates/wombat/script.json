@@ -1,0 +1,12 @@
+{"title": "Cube Poop", "takes": [{"take": "T01_all", "lines": [
+ {"id": 1, "text": "Wombats poop cubes.", "spoken": "Wombats poop cubes.", "hero": "title", "typed": "CUBES.", "gap_after": 0.4},
+ {"id": 2, "text": "A single wombat can leave 80 to 100 of them in one night.", "spoken": "A single wombat can leave eighty to a hundred of them in one night.", "hero": "grid of cubes + counter", "typed": "UP TO 100 A NIGHT"},
+ {"id": 3, "text": "Each one is about two centimeters across, with flat sides and corners.", "spoken": "Each one is about two centimeters across, with flat sides and corners.", "hero": "one cube, measured", "typed": "~2 CM"},
+ {"id": 4, "text": "The secret is the gut: its walls have stiff and stretchy bands that shape the corners.", "spoken": "The secret is the gut: its walls have stiff and stretchy bands that shape the corners.", "hero": "card: stiff / stretchy", "typed": "STIFF + STRETCHY"},
+ {"id": 5, "text": "Wombats stack them on rocks and logs to mark their territory, and cubes don't roll away.", "spoken": "Wombats stack them on rocks and logs to mark their territory, and cubes don't roll away.", "hero": "stacked cubes", "typed": "THEY DON'T ROLL"},
+ {"id": 6, "text": "The research even won an Ig Nobel Prize.", "spoken": "The research even won an Ig Nobel Prize.", "hero": "prize card", "typed": "IG NOBEL PRIZE 2019"},
+ {"id": 7, "text": "So if you ever find a pile of little brown dice in the Australian bush, remember:", "spoken": "So if you ever find a pile of little brown dice in the Australian bush, remember:", "hero": "fly back to title (loop)", "typed": ""}]}],
+ "fact_notes": ["Bare-nosed wombats produce 80-100 cubes per night, ~2 cm sides (Yang et al. 2021, Soft Matter).",
+  "Cube shape comes from varying stiffness/elasticity of the intestinal wall (Yang et al. 2018 APS; 2021 Soft Matter).",
+  "Used as territory markers on rocks/logs; cubes are less likely to roll.",
+  "2019 Ig Nobel Prize in Physics (Patricia Yang, David Hu and colleagues)."]}
