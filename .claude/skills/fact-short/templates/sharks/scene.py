@@ -6,12 +6,13 @@ SPINE_X, BAR_X, CARD_X = -1500, -1950, 350
 
 
 def title(film, rows):
-    y = TITLE_Y - 700 * (len(rows) - 2) / 2 - 700
-    for text, size, rgb in rows:
+    """Stack title rows centred on TITLE_Y, spacing by the sizes of neighbouring rows."""
+    gaps = [0.5 * (a[1] + b[1]) + 120 for a, b in zip(rows, rows[1:])]
+    y = TITLE_Y - sum(gaps) / 2 + rows[0][1] * 0.35
+    for i, (text, size, rgb) in enumerate(rows):
         film.add(BigText(text, 0, y, size, -1.0, rgb=rgb, grunge=False))
-        y += 800 if size > 600 else 750
-
-
+        if i < len(gaps):
+            y += gaps[i]
 def card(film, y, head, lines, t, acc):
     film.add(Card(CARD_X, y, 3100, 1850, t, title=head, lines=lines, accent=acc, title_size=460, body_size=210))
     film.add(Route((SPINE_X, y), (CARD_X - 1550, y), t_in=t, dur=0.3, bend=0.0, width=30, rgb=acc))

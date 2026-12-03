@@ -1,0 +1,12 @@
+{"title": "Guillotine and Star Wars", "takes": [{"take": "T01_all", "lines": [
+ {"id": 1, "text": "France was still using the guillotine when Star Wars came out.", "spoken": "France was still using the guillotine when Star Wars came out.", "hero": "title", "typed": "", "gap_after": 0.4},
+ {"id": 2, "text": "The guillotine was first used in Paris in 1792, during the French Revolution.", "spoken": "The guillotine was first used in Paris in seventeen ninety-two, during the French Revolution.", "hero": "1792 card", "typed": "1792"},
+ {"id": 3, "text": "In May 1977, Star Wars hit cinemas.", "spoken": "In May nineteen seventy-seven, Star Wars hit cinemas.", "hero": "Star Wars card", "typed": "MAY 1977"},
+ {"id": 4, "text": "Four months later, France carried out its last guillotine execution.", "spoken": "Four months later, France carried out its last guillotine execution.", "hero": "last execution card", "typed": "SEPT 1977"},
+ {"id": 5, "text": "That's 185 years of the same machine.", "spoken": "That's one hundred and eighty-five years of the same machine.", "hero": "bar + counter", "typed": "185 YEARS"},
+ {"id": 6, "text": "France only abolished the death penalty in 1981.", "spoken": "France only abolished the death penalty in nineteen eighty-one.", "hero": "1981 card", "typed": "1981"},
+ {"id": 7, "text": "So the next time you watch a lightsaber duel, remember:", "spoken": "So the next time you watch a lightsaber duel, remember:", "hero": "fly back to title (loop)", "typed": ""}]}],
+ "fact_notes": ["First guillotine execution: 25 April 1792, Paris (Britannica 'guillotine').",
+  "Star Wars US release: 25 May 1977.",
+  "Last guillotine execution in France: 10 September 1977, Marseille (Britannica; widely reported).",
+  "1977 - 1792 = 185 years. France abolished capital punishment 9 October 1981 (Badinter law)."]}

@@ -1,0 +1,12 @@
+{"title": "Older Than the Aztecs", "takes": [{"take": "T01_all", "lines": [
+ {"id": 1, "text": "Oxford University is older than the Aztec Empire.", "spoken": "Oxford University is older than the Aztec Empire.", "hero": "title", "typed": "", "gap_after": 0.4},
+ {"id": 2, "text": "People were already teaching at Oxford by 1096.", "spoken": "People were already teaching at Oxford by ten ninety-six.", "hero": "1096 card", "typed": "1096"},
+ {"id": 3, "text": "The Aztecs founded their capital, Tenochtitlan, around 1325.", "spoken": "The Aztecs founded their capital, Tenochtitlan, around thirteen twenty-five.", "hero": "1325 card", "typed": "1325"},
+ {"id": 4, "text": "That's more than 200 years after Oxford's first lectures.", "spoken": "That's more than two hundred years after Oxford's first lectures.", "hero": "bar + counter 229", "typed": "229 YEARS"},
+ {"id": 5, "text": "The Aztec Empire itself only formed in 1428.", "spoken": "The Aztec Empire itself only formed in fourteen twenty-eight.", "hero": "1428 card", "typed": "1428"},
+ {"id": 6, "text": "It fell in 1521, and Oxford is still teaching today.", "spoken": "It fell in fifteen twenty-one, and Oxford is still teaching today.", "hero": "1521 card", "typed": "1521"},
+ {"id": 7, "text": "So when you picture the ancient Aztecs, remember:", "spoken": "So when you picture the ancient Aztecs, remember:", "hero": "fly back to title (loop)", "typed": ""}]}],
+ "fact_notes": ["University of Oxford: 'teaching existed at Oxford in some form in 1096' (ox.ac.uk history page); grew rapidly from 1167.",
+  "Tenochtitlan founded c. 1325 (traditional date; Britannica).",
+  "Aztec Triple Alliance (the empire) formed 1428; Tenochtitlan fell to Cortes 13 August 1521.",
+  "1325 - 1096 = 229 years."]}

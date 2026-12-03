@@ -44,7 +44,7 @@ fifo. Then the user runs `/reload-plugins`.
    - Hedge where the science hedges (for example "shark-like fish", "about", "c.").
    - Refuse popular myths, such as the 60%-banana DNA claim or "blood vessels wrap the Earth".
    - Before narrating any span between BC and AD dates, remember there is no year zero.
-2. **Project:** `bash scripts/new.sh <name> [timeline|wombat|cleopatra|mammoth]`.
+2. **Project:** `bash scripts/new.sh <name> [timeline|wombat|cleopatra|mammoth|guillotine|oxford]`.
    - `timeline` (the sharks template) is a vertical scale-accurate timeline with cards, bars and counters.
    - `wombat` is a free layout: a counting grid, a measured object, a stack and cards.
 3. **Script.**
@@ -94,7 +94,7 @@ fifo. Then the user runs `/reload-plugins`.
 
 ## Topic backlog
 
-**History:** Oxford is older than the Aztec Empire; France's last guillotine execution was in 1977;
+**History:**
 Harvard is older than calculus; Nintendo was founded in 1889; Russia and the US are 3.8 km apart; the
 Emu War.
 
@@ -104,4 +104,4 @@ your stomach lining renews every few days.
 **Animals:** a Greenland shark may predate the USA; octopuses have three hearts and blue blood;
 tardigrades have survived space; a mantis shrimp's punch boils water.
 
-**Done:** Cleopatra and the iPhone, sharks and trees, mammoths and pyramids, wombat cubes.
+**Done:** Cleopatra and the iPhone, sharks and trees, mammoths and pyramids, wombat cubes, guillotine and Star Wars, Oxford and the Aztecs.
