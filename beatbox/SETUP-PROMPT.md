@@ -6,6 +6,12 @@ You are running on my own computer. Please set up the **Beatbox to Beats** web a
 
 A static web app (plain HTML + JS, no build step, no dependencies) in the `beatbox/` folder of the GitHub repo `sean-ami/sidequest`, on branch `ccr-eabd2016-lyba63`. It needs the **microphone**, and browsers only allow the mic on **HTTPS** pages, so a plain `http://100.x.y.z:port` link is not enough. Use `tailscale serve` to give it a real `https://<machine>.<tailnet>.ts.net` address.
 
+## Known about this machine
+
+- It's a Windows PC. Projects live on the `E:` drive (for example `E:\CardForge`).
+- **CardForge already uses local port 8765** and is started by `E:\CardForge\start_cardforge_phone.bat`. Leave port 8765 and that script alone. A small `.bat` next to the clone (e.g. `start_beatbox_phone.bat`) is a good way to start Beatbox the same way.
+- On Windows use `py -m http.server 8766 --bind 127.0.0.1`. Check ports with `netstat -ano | findstr :8766`.
+
 ## Steps
 
 1. **Look around first.**
@@ -23,13 +29,13 @@ A static web app (plain HTML + JS, no build step, no dependencies) in the `beatb
    - Run `node --test beatbox/test/dsp.test.mjs`. All tests should pass. (The zip test uses `unzip`. If that one fails only because `unzip` is missing, that's fine.)
 
 4. **Serve it locally on a free port.**
-   - Pick a port that nothing else uses (try `8765`; check with `lsof -i :8765` / `netstat`).
-   - From the `beatbox/` folder: `python3 -m http.server 8765 --bind 127.0.0.1` (or `npx --yes http-server -p 8765 -a 127.0.0.1`).
+   - Pick a port that nothing else uses (try `8766`; check with `lsof -i :8766` / `netstat`).
+   - From the `beatbox/` folder: `python3 -m http.server 8766 --bind 127.0.0.1` (or `npx --yes http-server -p 8766 -a 127.0.0.1`).
    - Bind to `127.0.0.1` so only Tailscale's HTTPS front door is exposed.
-   - Check: `curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:8765/` returns `200`.
+   - Check: `curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:8766/` returns `200`.
 
 5. **Put Tailscale HTTPS in front of it**, on an HTTPS port CardForge isn't using (`8443` if free, otherwise `10000` or another free port):
-   - `tailscale serve --bg --https=8443 http://127.0.0.1:8765`
+   - `tailscale serve --bg --https=8443 http://127.0.0.1:8766`
    - If it says HTTPS certificates aren't enabled, stop and tell me. I need to turn on **DNS → HTTPS Certificates** in the Tailscale admin console.
    - **Do not use `tailscale funnel`.** This should stay private to my tailnet.
    - Check: `tailscale serve status` shows both CardForge's entry (unchanged) and the new one. `curl -s -o /dev/null -w "%{http_code}" https://<machine>.<tailnet>.ts.net:8443/` returns `200`.
